@@ -18,7 +18,7 @@ graph LR
     F[JTAG] --> E
     end
     G[STLink] --> F
-    H[Computer] --> |Flashes code| 
+    H[Computer] --> |Flashes code| G 
 ```
 
 ## Pins and roles
