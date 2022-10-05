@@ -9,6 +9,7 @@ There are a total of
 ```mermaid
 graph LR
     A[Computer] --> |Powers| B(USB)
+    subgraph ide1 [one]
     B --> C[Protection]
     C --> |+5V| D[LDO]
     D --> |+3.3V| E[Micro-Controller]
