@@ -7,15 +7,15 @@ The SPIN board focuses on delivering a simple and elegant solution for power ele
 There are a total of
 
 ```mermaid
-graph LR
-    A[Computer] --> |Powers| B(USB)
-    subgraph ide1 [one]
-    B --> C[Protection]
-    C --> |+5V| D[LDO]
-    D --> |+3.3V| E[Micro-Controller]
-    F[JTAG] --> E 
-    G[STLink] --> F
-    H[Computer] --> |Flashes code| G
+    graph LR
+        A[Computer] --> |Powers| B(USB)
+        subgraph ide1 [one]
+        B --> C[Protection]
+        C --> |+5V| D[LDO]
+        D --> |+3.3V| E[Micro-Controller]
+        F[JTAG] --> E 
+        G[STLink] --> F
+        H[Computer] --> |Flashes code| G
 ```
 
 ## Pins and roles
