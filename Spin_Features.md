@@ -7,7 +7,7 @@ The SPIN board focuses on delivering a simple and elegant solution for power ele
 There are a total of
 
 ```mermaid
-graph TD
+graph LR
     A[Computer] --> B(USB)
     B --> C[Protection]
     C --> D[Micro-Controller]
