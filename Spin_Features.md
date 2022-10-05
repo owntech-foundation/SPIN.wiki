@@ -11,9 +11,9 @@ graph LR
     A[Computer] --> |Powers| B(USB)
     B --> C[Protection]
     C --> |+5V| D[LDO]
-    D --> |+3.3V|[Micro-Controller]
-    E[JTAG] --> D 
-    F[Computer] --> |Flashes code| E
+    D --> |+3.3V| E[Micro-Controller]
+    F[JTAG] --> E 
+    G[Computer] --> |Flashes code| F
 ```
 | Sub-system Name | Role description |
 |-----------------|------------------|
