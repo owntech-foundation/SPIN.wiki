@@ -9,7 +9,7 @@ The
 
 ```mermaid
 graph LR
-    A[Computer] --> |Powers| B(USB)
+    A[Computer] --> |Powers or Flashes Code| B(USB)
     subgraph ide1 [Spin]
     B --> C[Protection]    
     C --> |Data| E    
