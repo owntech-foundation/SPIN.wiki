@@ -9,7 +9,6 @@ The
 
 ```mermaid
 graph LR
-    A[Computer] --> |Powers or Flashes Code| B(USB)
     subgraph ide1 [Spin]
     B --> C[Protection]    
     C --> |Data| E    
@@ -17,8 +16,6 @@ graph LR
     D --> |+3.3V| E[Micro-Controller]
     F[JTAG] --> E
     end
-    G[STLink] --> F
-    H[Computer] --> |Flashes code| G 
 ```
 
 ## Pins and roles
