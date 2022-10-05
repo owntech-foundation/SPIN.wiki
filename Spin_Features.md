@@ -8,11 +8,12 @@ There are a total of
 
 ```mermaid
 graph LR
-    A[Computer] --> B(USB)
+    A[Computer] --> |Powers| B(USB)
     B --> C[Protection]
-    C --> D[Micro-Controller]
+    C --> |+5V| D[LDO]
+    D --> |+3.3V|[Micro-Controller]
     E[JTAG] --> D 
-    F[Computer] --> E
+    F[Computer] --> |Flashes code| E
 ```
 | Sub-system Name | Role description |
 |-----------------|------------------|
