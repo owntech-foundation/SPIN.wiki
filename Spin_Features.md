@@ -19,6 +19,11 @@ graph LR
     end
     G[STLink] --> F
     H[Computer] --> |Flashes code| G
+    subgraph E[Microcontroller]
+    I[PWM]
+    J[ADC]
+    end
+
 ```
 
 ## Pins and roles
