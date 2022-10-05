@@ -20,7 +20,7 @@ graph LR
     C --> |Data| E    
     C --> |+5V| D[LDO]
     D --> |+3.3V| E[Micro-Controller]
-    F[JTAG] --> E
+    F[JTAG] ----> |Data| E
     end
 ```
 
@@ -32,47 +32,45 @@ Using a classic USB-C connector, this part allows the user to connect to the com
 
 _The schematic of the USB connector and its TVS protection._
 
- There are three protections in this board. 
+There are three protections in this board.
 
-1. Electrostatic discharges and Overvoltages protection (TVS) 
+1. Electrostatic discharges and Overvoltages protection (TVS)
 2. Computer reverse current/voltage protection (Diode)
-3. Computer USB port short circuit (PTC fuse) 
+3. Computer USB port short circuit (PTC fuse)
 
 ### The LDO
 
-The USB provides the board with +5VDC power. However, the micro-controller requires +3.3V, which is provided via an onboard low dropout (LDO) component. Its schematics are given in the image below. 
+The USB provides the board with +5VDC power. However, the micro-controller requires +3.3V, which is provided via an onboard low dropout (LDO) component. Its schematics are given in the image below.
 
 ![ldo_circuit_schematics](uploads/f3b1cf46cc7e2367497d891e57943d68/ldo_circuit_schematics.png "Details of the schamatics associated with the Low-Dropout feeder embeeded onto the SPIN board")
 
 _The schematics of the LDO implementation used in the SPIN board_
 
-**Important note:** The stability of the LDO requires a dedicated resistor to raise the equivalent series resistance (ESR) of its output capacitor. This is done by resistor R1 in the schematic above. 
+**Important note:** The stability of the LDO requires a dedicated resistor to raise the equivalent series resistance (ESR) of its output capacitor. This is done by resistor R1 in the schematic above.
 
 For safety reasons, a PTC fuse is connected in the input of the LDO to protect the micro-controller from short-circuits.
 
 ### The JTAG
 
-A JTAG allows programming the micro-controller when it does not have a bootloader or using advanced debugging features when necessary. Its schematic is shown in the image below. 
+A JTAG allows programming the micro-controller when it does not have a bootloader or using advanced debugging features when necessary. Its schematic is shown in the image below.
 
 ![jtag_spin_schematics](uploads/b0cb23e23098e3fda6072b0f166455c4/jtag_spin_schematics.png "Details of the schematics associated with the JTAG of the SPIN board.")
 
 _Schematics of the JTAG implementation in the SPIN board_
 
-Notice the pull down resistor needed by the STLINKv3 to operate.   
+Notice the pull down resistor needed by the STLINKv3 to operate.
 
 ### The micro-controller block
 
-The micro-controller is the brain of the power converter. To drive power electronics, power converters require: 
+The micro-controller is the brain of the power converter. To drive power electronics, power converters require:
 
-* A high-resolution PWM peripheral to allow very precise control of the voltage, current or power in the input or output, 
+* A high-resolution PWM peripheral to allow very precise control of the voltage, current or power in the input or output,
 * A PWM peripheral that supports different types of modulation, mainly left-aligned and center aligned
-* A very strict timing of the ADC trigger, which provides a very good control of the noise in the measurements used by the control 
+* A very strict timing of the ADC trigger, which provides a very good control of the noise in the measurements used by the control
 * A dedicated floating point unit peripheral for fast calculations needed by complex control loops
 * Support for communication peripherals, which provides the power converter with the means of deploying high-level control algorithms
 
-All of these features are present in the micro-controller used in the spin board, the **SMT32G474RE.** 
-
- 
+All of these features are present in the micro-controller used in the spin board, the **SMT32G474RE.**
 
 ## Pins and roles
 
