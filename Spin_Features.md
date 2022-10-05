@@ -11,8 +11,8 @@ graph LR
     A[Computer] --> B(USB)
     B --> C[Protection]
     C --> D[Micro-Controller]
-    D --> E[JTAG]
-    E --> F[Computer]
+    E[JTAG] --> D 
+    F[Computer] --> E
 ```
 | Sub-system Name | Role description |
 |-----------------|------------------|
