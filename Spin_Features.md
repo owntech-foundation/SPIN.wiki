@@ -4,7 +4,8 @@ The SPIN board focuses on delivering a simple and elegant solution for power ele
 
 ## Board sub-systems
 
-There are a total of
+There are two main ways to connect to the SPIN board: Either via USB or via a JTAG. 
+The 
 
 ```mermaid
 graph LR
