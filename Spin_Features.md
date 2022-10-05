@@ -18,12 +18,7 @@ graph LR
     F[JTAG] --> E
     end
     G[STLink] --> F
-    H[Computer] --> |Flashes code| G
-    subgraph E[Microcontroller]
-    I[PWM]
-    J[ADC]
-    end
-
+    H[Computer] --> |Flashes code| 
 ```
 
 ## Pins and roles
