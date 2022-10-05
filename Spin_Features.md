@@ -2,7 +2,7 @@
 
 The SPIN board focuses on delivering a simple and elegant solution for power electronics control specifically or very high-precision measurements and PWM generation in general. This page explains the features of the board, its schematics and pins.
 
-## Sub-systems
+## Board sub-systems
 
 There are a total of
 
@@ -13,18 +13,9 @@ graph LR
     C --> |+5V| D[LDO]
     D --> |+3.3V| E[Micro-Controller]
     F[JTAG] --> E 
-    G[Computer] --> |Flashes code| F
+    G[STLink] --> F
+    H[Computer] --> |Flashes code| G
 ```
-| Sub-system Name | Role description |
-|-----------------|------------------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 ## Pins and roles
 
