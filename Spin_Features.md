@@ -4,19 +4,17 @@ The SPIN board focuses on delivering a simple and elegant solution for power ele
 
 ## Sub-systems
 
-There are a total of 
+There are a total of
 
 ```mermaid
 graph TD
-        A[Computer] --> B(USB)
-        B --> C[Protection]
-        C --> D[Micro-Controller]
-        D <-- E[JTAG]
-        E <-- F[Computer]
+    A[Computer] --> B(USB)
+    B --> C[Protection]
+    C --> D[Micro-Controller]
+    D --> E[JTAG]
+    E --> F[Computer]
 ```
-
-
-|  Sub-system Name | Role description |
+| Sub-system Name | Role description |
 |-----------------|------------------|
 |  |  |
 |  |  |
@@ -28,7 +26,6 @@ graph TD
 |  |  |
 
 ## Pins and roles
-
 
 live editor:https://mermaid.live/ doc: https://mermaid-js.github.io/
 
