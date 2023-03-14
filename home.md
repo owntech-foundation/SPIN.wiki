@@ -1,6 +1,6 @@
 # The SPIN Board Wiki
 
-The SPIN board is the brains of the OwnTech project. It hosts a small-but-powerful STM32G4 micro-controller full of juicy features and capable of fine motor control. This wiki explains the board itself, its features, design decisions and perks.
+The SPIN board is basically a micro-controller dedicated to Power Electronic usage, it is the brain of the OwnTech project. It hosts a small-but-powerful STM32G4 micro-controller full of juicy features and capable of fine motor control. This wiki explains the board itself, its features, design decisions and perks.
 
 ![spin_board_photo-removebg-preview](uploads/f64ede6e452299b99c4ba681a690cff3/spin_board_photo-removebg-preview.png "The spin board - the brains behind the power")
 
