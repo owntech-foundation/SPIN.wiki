@@ -10,7 +10,7 @@ The SPIN is a four-layered PCB with a particular set of challenges when routing:
 * Pin availability - routing most pins to the castellated holes in the outside of the board
 * Appropriate grouding - route the castellated holes according to the state of the art in digital grounding
 * Oscillator routing - oscillators require a special technique for grounding which shield their signal from interference
-* USB routing - USB require a controlled impedance routing to guarantee signal integrity
+* USB routing - USB requires a controlled impedance routing to guarantee signal integrity
 * Using the inner layers of the PCB as noise shields
 * Routing signals on the bottom layer
 * Using the top layer as a component layer
@@ -26,8 +26,8 @@ _3D view of the SPIN board showing its components placement_
 The image above shows the placement of the main blocks of components of the board:
 
 * The USB-C is placed on the right, followed closely by its protections.
-* The LEDs are places on either side of the USB connector.
-* The LDO and the decoupling capacitors are placed very closely to the USB.
+* The LEDs are placed on either side of the USB connector.
+* The LDO and the decoupling capacitors are placed very close to the USB.
 * The STM32G4 is in the middle of the board and tilted to allow easy access to the pins during routing
 * The buttons are on the other side of the board, near the JTAG connector.
 * The HSE is placed near the OwnTech logo, with plenty of space for their special routing needs.
@@ -44,7 +44,7 @@ On the top layer, the
 
 _Top-layer routing - Mainly power signals and some of the pins are routed to this layer._
 
-A main +3.3V axis can be seen from the left to the right of the board, bringing the power to the STM32 via its decoupling capacitors, the buttons and the JTAG.
+A main +3.3V axis can be seen from the left to the right of the board, bringing the power to the STM32 via its decoupling capacitors, the buttons, and the JTAG.
 
 ## Mid layers - Shielding signals
 
