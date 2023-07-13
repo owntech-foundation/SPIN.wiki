@@ -1,10 +1,10 @@
 # Spin features
 
-The SPIN board focuses on delivering a simple and elegant solution for power electronics control specifically or very high-precision measurements and PWM generation in general. This page explains the features of the board, its schematics and pins.
+The SPIN board focuses on delivering a simple and elegant solution for power electronics control specifically or very high-precision measurements and PWM generation in general. This page explains the features of the board, its schematics, and pins.
 
 ## Board sub-systems
 
-There are 4 main sub systems inside the SPIN board.
+There are 4 main sub-systems inside the SPIN board.
 
 - The USB connection and its protection
 - The LDO
@@ -40,7 +40,7 @@ There are three protections in this board.
 
 ### The LDO
 
-The USB provides the board with +5VDC power. However, the micro-controller requires +3.3V, which is provided via an onboard low dropout (LDO) component. Its schematics are given in the image below.
+The USB provides the board with +5VDC power. However, the microcontroller requires +3.3V, which is provided via an onboard low dropout (LDO) component. Its schematics are given in the image below.
 
 ![ldo_circuit_schematics](uploads/f3b1cf46cc7e2367497d891e57943d68/ldo_circuit_schematics.png "Details of the schamatics associated with the Low-Dropout feeder embeeded onto the SPIN board")
 
@@ -48,11 +48,11 @@ _The schematics of the LDO implementation used in the SPIN board_
 
 **Important note:** The stability of the LDO requires a dedicated resistor to raise the equivalent series resistance (ESR) of its output capacitor. This is done by resistor R1 in the schematic above.
 
-For safety reasons, a PTC fuse is connected in the input of the LDO to protect the micro-controller from short-circuits.
+For safety reasons, a PTC fuse is connected to the input of the LDO to protect the microcontroller from short-circuits.
 
 ### The JTAG
 
-A JTAG allows programming the micro-controller when it does not have a bootloader or using advanced debugging features when necessary. Its schematic is shown in the image below.
+A JTAG allows programming the microcontroller when it does not have a bootloader or using advanced debugging features when necessary. Its schematic is shown in the image below.
 
 ![jtag_spin_schematics](uploads/b0cb23e23098e3fda6072b0f166455c4/jtag_spin_schematics.png "Details of the schematics associated with the JTAG of the SPIN board.")
 
@@ -62,15 +62,15 @@ Notice the pull down resistor needed by the STLINKv3 to operate.
 
 ### The micro-controller block
 
-The micro-controller is the brain of the power converter. To drive power electronics, power converters require:
+The microcontroller is the brain of the power converter. To drive power electronics, power converters require:
 
-* A high-resolution PWM peripheral to allow very precise control of the voltage, current or power in the input or output,
-* A PWM peripheral that supports different types of modulation, mainly left-aligned and center aligned
+* A high-resolution PWM peripheral to allow very precise control of the voltage, current, or power in the input or output,
+* A PWM peripheral that supports different types of modulation, mainly left-aligned and center-aligned
 * A very strict timing of the ADC trigger, which provides a very good control of the noise in the measurements used by the control
 * A dedicated floating point unit peripheral for fast calculations needed by complex control loops
 * Support for communication peripherals, which provides the power converter with the means of deploying high-level control algorithms
 
-All of these features are present in the micro-controller used in the spin board, the **SMT32G474RE.** It was implemented onto the SPIN with a few support sub-systems, shown in the image below.
+All of these features are present in the microcontroller used in the spin board, the **SMT32G474RE.** It was implemented onto the SPIN with a few support sub-systems, shown in the image below.
 
 ```mermaid
 graph LR
@@ -89,19 +89,19 @@ The High-Speed External Oscillator (HSE) was chosen to match the design present 
 
 ![HSE_schematic_spin](uploads/cc39df3b3b596022de67e2e4987412a9/HSE_schematic_spin.png)
 
-_Schematic of the crystal ossilator implemented in the SPIN board_
+_Schematic of the crystal oscillator implemented in the SPIN board_
 
 The capacitors were chosen to match the 24MHz frequency and chosen according to the datasheet criteria explained in the image above.
 
 #### Decoupling Capacitors
 
-Powering the MCU requires not only a +3.3VDC supply from the LDO, but also a good noise rejection. This is achieved with the decoupling capacitors whose schematics is shows in the image below.
+Powering the MCU requires not only a +3.3VDC supply from the LDO but also a good noise rejection. This is achieved with the decoupling capacitors whose schematics are shown in the image below.
 
 ![decoupling_capacitors_mcu_spin](uploads/a962a3e36ed702de19d3c3ef29cf121b/decoupling_capacitors_mcu_spin.png "Details of the decoupling capacitors chosen to filter the input voltage of the spin board.")
 
 _Details of the decoupling capacitors chosen to filter the input voltage of the spin board._
 
-A ferrite bead is introduced to filter common mode noise, providing the analog pins with the +3.3VA, which is a stable DC potencial.
+A ferrite bead is introduced to filter common mode noise, providing the analog pins with the +3.3VA, which is a stable DC potential.
 
 A voltage reference of 2048mV is also filtered, providing the board with a clear and stable voltage to be used with its ADC peripherals.
 
@@ -110,31 +110,31 @@ A voltage reference of 2048mV is also filtered, providing the board with a clear
 Two buttons were deployed in the SPIN board:
 
 * The RESET (RST) used to reset the MCU
-* The BOOT buttons used to trigger the bootloader into a mode that allows the user to upload the code
+* The BOOT button is used to trigger the bootloader into a mode that allows the user to upload the code
 
-The bootloader function has been developed in a more advanced state, and now it is possible to flash the micro-controller via USB without pressing the button. Their schematic detail is shown in the image below.
+The bootloader function has been developed in a more advanced state, and now it is possible to flash the microcontroller via USB without pressing the button. Their schematic detail is shown in the image below.
 
 ![schematic_RST_BOOT_buttons_spin](uploads/c99b4daf92632386227a785a594948c5/schematic_RST_BOOT_buttons_spin.png "Detail of the schematic showing both buttons ")
 
 _Detail of the schematic showing both buttons_
 
-Notice that the gpio used by the bootloader is the PC14 as it provides no advanced feature to the board.
+Notice that the GPIO used by the bootloader is the PC14 as it provides no advanced feature to the board.
 
 Finally, the MCU will be detailed below by exposing its pins and their functions.
 
 ## Pins and roles
 
-The SPIN board gives access to all but one pin of the STM32G474RE. The pins, their names and functions are detailed in the image below. 
+The SPIN board gives access to all but one pin of the STM32G474RE. The pins, their names, and their functions are detailed in the image below. 
 
 ![schematic_castellated_holes_spin_board](uploads/2b141bb75b5bdb171e031517f9246375/schematic_castellated_holes_spin_board.png "Detail of the pins available at the castellated hole edges of the SPIN board and its inner holes on the right ")
 
 _Detail of the pins available at the castellated hole edges of the SPIN board and its inner holes on the right_
 
-There are several groups of pins available at the edges of the board. Notice that ground pins are regularly connected. This guaranteed a good signal integrity on the board. Also notice that the SPIN board comes with inner holes which can be connected to unlock extra features. 
+There are several groups of pins available at the edges of the board. Notice that ground pins are regularly connected. This guaranteed a good signal integrity on the board. Also, notice that the SPIN board comes with inner holes which can be connected to unlock extra features. 
 
 The holes are mainly used for: 
 
 * HRTIM PWM pins: available at the `HRTIM_CHXX` pins
-* Measurement pins: These pins are the input ports of the microcontroller ADCs. In the current implementation ADC1 and ADC2 are available. Other ADCs will be made available on the longer term, but their pins are already accessible.
-* SPI pins: Used to communicated in SPI between micro-controllers
+* Measurement pins: These pins are the input ports of the microcontroller ADCs. In the current implementation, ADC1 and ADC2 are available. Other ADCs will be made available in the longer term, but their pins are already accessible.
+* SPI pins: Used to communicate in SPI between micro-controllers
 * USART pins: Used as serial communication pins by the micro-controller
