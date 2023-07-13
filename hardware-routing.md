@@ -52,7 +52,7 @@ A main +3.3V axis can be seen from the left to the right of the board, bringing 
 
 _Mid-layer 1 routing - It is possible to see the special routing technique for the HSE on the bottom left_
 
-The HSE requires a special routing technique where its ground is semi-isolated from the ground plane to avoid noice interfering with the oscillators' output signal.
+The HSE requires a special routing technique where its ground is semi-isolated from the ground plane to avoid noise interfering with the oscillators' output signal.
 
 ![mid_layer_2_spin](uploads/470c709692f5cb4ce1cf514c7821118b/mid_layer_2_spin.png "Mid-layer 2 - Mainly used as a GND shield")
 
