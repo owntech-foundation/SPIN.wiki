@@ -8,8 +8,8 @@ The SPIN is a four-layered PCB with a particular set of challenges when routing:
 
 * Signal integrity - routing power away from signals
 * Pin availability - routing most pins to the castellated holes in the outside of the board
-* Appropriate grouding - route the castellated holes according to the state of the art in digital grounding
-* Oscillator routing - oscillators require a special technique for grounding which shield their signal from interference
+* Appropriate grounding - route the castellated holes according to the state of the art in digital grounding
+* Oscillator routing - oscillators require a special technique for grounding which shields their signal from interference
 * USB routing - USB requires a controlled impedance routing to guarantee signal integrity
 * Using the inner layers of the PCB as noise shields
 * Routing signals on the bottom layer
