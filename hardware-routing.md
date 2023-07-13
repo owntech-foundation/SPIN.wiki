@@ -12,7 +12,7 @@ The SPIN is a four-layered PCB with a particular set of challenges when routing:
 * Oscillator routing - oscillators require a special technique for grounding which shields their signal from interference
 * USB routing - USB requires a controlled impedance routing to guarantee signal integrity
 * Using the inner layers of the PCB as noise shields
-* Routing signals on the bottom layer
+* Routing signals on top and bottom layers
 * Using the top layer as a component layer
 
 ## Component placement and Board overview
