@@ -1,5 +1,3 @@
-# Spin features
-
 The SPIN board focuses on delivering a simple and elegant solution for power electronics control specifically or very high-precision measurements and PWM generation in general. This page explains the features of the board, its schematics, and pins.
 
 ## Board sub-systems
