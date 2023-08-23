@@ -1,4 +1,4 @@
-The SPIN board focuses on delivering a simple and elegant solution for power electronics control specifically or very high-precision measurements and PWM generation in general. This page explains the features of the board, its schematics, and pins.
+The SPIN board focuses on delivering a simple and elegant solution for power electronics control specifically for very high-precision measurements and PWM generation. This page explains the features of the board, its schematics, and pins.
 
 ## Board sub-systems
 
@@ -58,7 +58,7 @@ _Schematics of the JTAG implementation in the SPIN board_
 
 Notice the pull down resistor needed by the STLINKv3 to operate.
 
-### The micro-controller block
+### The microcontroller block
 
 The microcontroller is the brain of the power converter. To drive power electronics, power converters require:
 
@@ -107,8 +107,8 @@ A voltage reference of 2048mV is also filtered, providing the board with a clear
 
 Two buttons were deployed in the SPIN board:
 
-* The RESET (RST) used to reset the MCU
-* The BOOT button is used to trigger the bootloader into a mode that allows the user to upload the code
+* The RESET (RST) to reset the MCU
+* The BOOT button to trigger the bootloader into a mode that allows the user to upload the code
 
 The bootloader function has been developed in a more advanced state, and now it is possible to flash the microcontroller via USB without pressing the button. Their schematic detail is shown in the image below.
 
@@ -128,7 +128,7 @@ The SPIN board gives access to all but one pin of the STM32G474RE. The pins, the
 
 _Detail of the pins available at the castellated hole edges of the SPIN board and its inner holes on the right_
 
-There are several groups of pins available at the edges of the board. Notice that ground pins are regularly connected. This guaranteed a good signal integrity on the board. Also, notice that the SPIN board comes with inner holes which can be connected to unlock extra features. 
+There are several groups of pins available at the edges of the board. Notice that ground pins are regularly connected. This guarantee a good signal integrity on the board. Also, notice that the SPIN board comes with inner holes which can be connected to unlock extra features. 
 
 The holes are mainly used for: 
 
