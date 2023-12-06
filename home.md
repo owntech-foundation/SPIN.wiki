@@ -6,7 +6,7 @@ The SPIN board is a microcontroller dedicated to Power Electronic usage, it can 
 
 _The spin board - the brains behind the power_
 
-## All aboard! yes
+## All aboard! no
 
 The SPIN board is a minimalist design, focusing on delivering a simple, elegant, and powerful solution for power electronics control.
 
